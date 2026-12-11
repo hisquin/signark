@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## ARKON SIGNAL
+- Keep the assessment browser-only with in-memory answers; the product explicitly excludes accounts, persistence and paid APIs.
+- Keep schema validation and deterministic report logic in `src/lib/assessment.ts`, with rule tests in `src/test/assessment.test.ts`, so recommendations remain transparent and reproducible.
+- Keep landing, guided form and report presentation in `src/components/signal/`; the home route owns the temporary workflow state.
+- Configure public enquiry destinations in `src/lib/contact-config.ts`; validate and encode links, and never invent contact details or imply that opening a draft sends it.
+- Use semantic AS-BUILT color and typography tokens in `src/styles.css`; reports use the browser print dialog with a dedicated print stylesheet.
